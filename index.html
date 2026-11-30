@@ -2,30 +2,160 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Verdant</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Verdancy Home</title>
+<meta name="description" content="Verdancy Home is a cozy botanical life sim for iPhone. Grow real houseplants, move from a studio flat to a home of your own, and never lose a plant.">
+<meta name="theme-color" content="#121A17">
+<link rel="icon" href="img/icon.png">
+<link rel="apple-touch-icon" href="img/icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Nunito:wght@800;900&family=Patrick+Hand&display=swap">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<main>
-  <header>
-    <h1>Verdant</h1>
-    <p class="lede">A quiet game about keeping houseplants alive, and a home worth keeping them in.</p>
-  </header>
+<a class="skip" href="#main">Skip to the page</a>
 
-  <p>Verdant is a cozy botanical life sim for iPhone. You water, trim, repot and arrange a
-  collection of real plants &mdash; ferns, monsteras, orchids, roses &mdash; across a home that
-  grows from a studio apartment to a botanical estate.</p>
+<header class="topbar">
+  <div class="wrap">
+    <a class="brand" href="index.html"><img src="img/icon.png" alt="" width="40" height="40"><span>Verdancy Home</span></a>
+    <nav aria-label="Pages">
+      <a href="index.html" aria-current="page">Home</a>
+      <a href="privacy.html">Privacy</a>
+      <a href="support.html">Support</a>
+    </nav>
+  </div>
+</header>
 
-  <p>It is in beta testing with family and friends. There is no release date yet.</p>
+<main id="main">
+  <section class="hero">
+    <div class="wrap">
+      <div>
+        <img class="logo" src="img/logo.png" width="400" height="309" alt="Verdancy Home logo: a laurel wreath around a seedling in a terracotta pot">
+        <h1>A cozy home for real houseplants</h1>
+        <p class="lede">Water, trim, repot and rearrange a collection that grows from one fern in a studio
+        flat to a home of your own. Plants wilt when you forget them. They never die.</p>
+        <div class="cta">
+          <!-- REPLACE: swap this button for Apple's official "Download on the App Store" badge and the real link once the listing is live. -->
+          <a class="gbtn" href="#" aria-disabled="true">
+            <span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11 3h2v11.2l4-4 1.4 1.4L12 18l-6.4-6.4L7 10.2l4 4zM5 19h14v2H5z"/></svg>
+            <span><small>Coming soon</small>to the App Store</span></span>
+          </a>
+          <span class="note">For iPhone · Free, with optional purchases</span>
+        </div>
+      </div>
+      <div class="phone">
+        <img src="img/splash.jpg" width="562" height="1000" alt="A room from the game, seen from above like a dollhouse, full of potted plants">
+      </div>
+    </div>
+  </section>
 
-  <h2>Pages</h2>
-  <nav>
-    <a href="privacy.html">Privacy</a>
-    <a href="support.html">Support</a>
-  </nav>
+  <section class="band">
+    <div class="wrap">
+      <div class="band-head">
+        <span class="eyebrow">The collection</span>
+        <h2>Sixty-eight plants, each true to life</h2>
+        <p>Every plant needs its real light, water and soil. Start with forgiving ones from the
+        supermarket shelf, then work up to the plants collectors wait years for.</p>
+      </div>
+      <div class="fan">
+        <article class="pcard" style="--tilt:-6deg; --lift:10px">
+          <div class="art"><img src="img/peace_lily.png" width="360" height="360" alt="Peace lily painting" loading="lazy"></div>
+          <h3>Peace Lily</h3><p class="sci">Spathiphyllum wallisii</p><span class="rar">Common</span>
+        </article>
+        <article class="pcard uncommon" style="--tilt:-3deg; --lift:2px">
+          <div class="art"><img src="img/monstera.png" width="360" height="360" alt="Monstera painting" loading="lazy"></div>
+          <h3>Monstera</h3><p class="sci">Monstera deliciosa</p><span class="rar">Uncommon</span>
+        </article>
+        <article class="pcard rare" style="--tilt:0deg; --lift:-4px">
+          <div class="art"><img src="img/venus_flytrap.png" width="360" height="360" alt="Venus flytrap painting" loading="lazy"></div>
+          <h3>Venus Flytrap</h3><p class="sci">Dionaea muscipula</p><span class="rar">Rare</span>
+        </article>
+        <article class="pcard epic" style="--tilt:3deg; --lift:2px">
+          <div class="art"><img src="img/night_cereus.png" width="360" height="360" alt="Queen of the night painting" loading="lazy"></div>
+          <h3>Queen of the Night</h3><p class="sci">Epiphyllum oxypetalum</p><span class="rar">Epic</span>
+        </article>
+        <article class="pcard legendary" style="--tilt:6deg; --lift:10px">
+          <div class="art"><img src="img/albo_monstera.png" width="360" height="360" alt="Albo monstera painting" loading="lazy"></div>
+          <h3>Albo Monstera</h3><p class="sci">Monstera deliciosa 'Albo'</p><span class="rar">Legendary</span>
+        </article>
+      </div>
+    </div>
+  </section>
 
-  <footer>Made by Bryan Flynn.</footer>
+  <section class="band">
+    <div class="wrap">
+      <div class="band-head">
+        <span class="eyebrow">What you do</span>
+        <h2>Small jobs, done by hand</h2>
+      </div>
+      <div class="features">
+        <article class="paper feature">
+          <span class="badge" style="--t:var(--water)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5c-3.5 4.6-6.5 8.4-6.5 12A6.5 6.5 0 0 0 12 21a6.5 6.5 0 0 0 6.5-6.5c0-3.6-3-7.4-6.5-12z"/></svg></span>
+          <h3>Care you can feel</h3>
+          <p>Tip the watering can, pull the mister's trigger, snip spent leaves, shake soil into a new pot.
+          Each plant tells you what it wants, and the light by the window matters.</p>
+          <div class="pics"><img src="img/watering_can.png" width="260" height="165" alt="" loading="lazy" style="width:84px"></div>
+        </article>
+        <article class="paper feature">
+          <span class="badge" style="--t:#C77A4A"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 2.5 11H5v9h5.5v-6h3v6H19v-9h2.5z"/></svg></span>
+          <h3>Five homes to grow into</h3>
+          <p>Begin in a studio apartment and move up through a city flat, a townhouse with a courtyard and
+          a garden cottage, to a botanical estate or a farmhouse with an orchard.</p>
+        </article>
+        <article class="paper feature">
+          <span class="badge"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11 21v-7.2C7 13.6 4 10.8 4 6.5c4.5 0 7 2.5 7.5 6 .6-4.3 3.6-7.5 8.5-7.5 0 5-3.3 8.4-7.5 8.8V21z"/></svg></span>
+          <h3>A garden with visitors</h3>
+          <p>Grow tomatoes and lettuce in the beds, take cuttings, save seeds, and keep a field guide of the
+          robins, hedgehogs and bees that come by.</p>
+          <div class="pics">
+            <img src="img/robin.png" width="200" height="200" alt="Robin" loading="lazy">
+            <img src="img/hedgehog.png" width="200" height="200" alt="Hedgehog" loading="lazy">
+            <img src="img/honeybee.png" width="200" height="200" alt="Honeybee" loading="lazy">
+            <img src="img/ladybird.png" width="200" height="200" alt="Ladybird" loading="lazy">
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="band">
+    <div class="wrap">
+      <figure class="paper auntie" style="margin:0 auto">
+        <span class="pin" aria-hidden="true"></span>
+        <blockquote class="hand" style="margin:0">
+          I've retired, dear, so the seed vault is in your hands. Water when the soil is dry, find each plant
+          the light it likes, and don't fret if one droops. Nothing here ever dies. It just waits for you.
+        </blockquote>
+        <figcaption class="sign">
+          <span class="badge"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4l2.5 2.5L12 3l2.5 3.5L17 4v5a5 5 0 0 1-4 4.9V20h4v2H7v-2h4v-6.1A5 5 0 0 1 7 9z"/></svg></span>
+          Aunt Marigold
+        </figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="band">
+    <div class="wrap">
+      <div class="paper closing">
+        <h2>Let's get growing</h2>
+        <p class="muted">No accounts, no ads, no tracking. Your garden lives on your iPhone.</p>
+        <!-- REPLACE: App Store link once the listing is live. -->
+        <a class="gbtn" href="#" aria-disabled="true"><span>Coming soon to the App Store</span></a>
+      </div>
+    </div>
+  </section>
 </main>
+
+<footer class="footer">
+  <div class="wrap">
+    <nav aria-label="Footer">
+      <a href="privacy.html">Privacy</a>
+      <a href="support.html">Support</a>
+      <a href="mailto:support@verdancyhome.com">support@verdancyhome.com</a>
+    </nav>
+    <p>© 2026 Bryan Flynn. Made with care, and a lot of watering.</p>
+  </div>
+</footer>
 </body>
 </html>
