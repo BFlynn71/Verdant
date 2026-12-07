@@ -189,6 +189,25 @@ p { margin: 0; }
   .pcard { width: calc(50% - 6px); max-width: 190px; transform: rotate(calc(var(--tilt, 0deg) * .35)); }
 }
 
+/* ---------- home: the grand prize (mythical card) ---------- */
+.lastseed { display: flex; align-items: center; justify-content: center; gap: 44px; }
+.lastseed > div { max-width: 500px; display: grid; gap: 10px; }
+.lastseed h2 { font-size: clamp(28px, 4vw, 38px); color: var(--on-night); }
+.lastseed p { margin: 0; color: var(--on-night-soft); font-size: 18px; }
+.pcard.mythical {
+  --r: #9470B8; width: 210px; flex: none; border-color: transparent; text-align: center;
+  background: linear-gradient(var(--paper), var(--paper)) padding-box,
+    linear-gradient(135deg, #F7D4E3, #CFC2F2, #BDE3F2, #F5EDD1, #DBBDED) border-box;
+  box-shadow: var(--shadow), 0 0 46px rgba(201, 181, 238, .5);
+}
+.pcard.mythical .art { place-items: center; background: linear-gradient(145deg, #3B2F58, #6A548F 55%, #A889BE); }
+.pcard.mythical .art svg { width: 74%; fill: #FDF3FF; filter: drop-shadow(0 0 8px rgba(255, 240, 255, .8)); }
+.pcard.mythical p.sci { color: var(--ink-soft); font-size: 13px; }
+@media (max-width: 700px) {
+  .lastseed { flex-direction: column; gap: 28px; text-align: center; }
+  .lastseed > div { justify-items: center; }
+}
+
 /* ---------- home: features ---------- */
 .features { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
 .feature { display: flex; flex-direction: column; gap: 12px; }
