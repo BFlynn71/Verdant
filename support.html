@@ -11,7 +11,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Nunito:wght@800;900&family=Patrick+Hand&display=swap">
-<link rel="stylesheet" href="style.css?v=a08b7686">
+<link rel="stylesheet" href="style.css?v=b49805be">
 </head>
 <body>
 <a class="skip" href="#main">Skip to the page</a>
@@ -21,6 +21,7 @@
     <a class="brand" href="index.html"><img src="img/icon.png" alt="" width="40" height="40"><span>Verdancy Home</span></a>
     <nav aria-label="Pages">
       <a href="index.html">Home</a>
+      <a href="play.html">How to play</a>
       <a href="privacy.html">Privacy</a>
       <a href="support.html" aria-current="page">Support</a>
     </nav>
@@ -54,11 +55,14 @@
     </div>
   </div>
 
-  <div class="band-head">
+  <div class="band-head" id="questions">
     <span class="eyebrow">Common questions</span>
     <h2>Before you write</h2>
+    <p>New to the game? <a href="play.html">How to play</a> covers the basics.</p>
+    <nav class="faq-nav" aria-label="Question groups"><a href="#q-plants">Plants</a><a href="#q-goals">Goals, coins and homes</a><a href="#q-garden">Garden and seasons</a><a href="#q-home">Furniture and settings</a><a href="#q-buying">Purchases and your iPhone</a></nav>
   </div>
 
+  <h3 class="faq-group" id="q-plants">Plants</h3>
   <div class="faq">
     <details class="paper">
       <summary>A plant is wilting and I keep watering it.</summary>
@@ -72,9 +76,84 @@
       with care. That is a promise the game keeps.</p></div>
     </details>
     <details class="paper">
+      <summary>Where is the plant I just bought?</summary>
+      <div class="answer"><p>On the potting bench. Tap the tab on the left edge of the screen, then drag the plant into the room. The bench holds 12, so if it’s full, place one first.</p></div>
+    </details>
+    <details class="paper">
+      <summary>How do I move a plant?</summary>
+      <div class="answer"><p>Hold your finger on it for a moment, then drag it where you like. With more than one room, you can also tap the plant and choose Move to.</p></div>
+    </details>
+    <details class="paper">
+      <summary>My plant has stopped growing.</summary>
+      <div class="answer"><p>It has probably filled its pot. If the plant’s card shows Repot, tap it. Plants in garden beds never need repotting.</p></div>
+    </details>
+    <details class="paper">
+      <summary>How do I get rid of pests?</summary>
+      <div class="answer"><p>Tap the plant, then Pests, and choose the remedy that suits the bug. <a href="play.html#pests">Here’s which one works on what.</a></p></div>
+    </details>
+    <details class="paper">
+      <summary>Why can’t I take a cutting?</summary>
+      <div class="answer"><p>The plant may be too young, it may have given one in the last day, or the rooting rack may be full. The Cutting tool tells you which.</p></div>
+    </details>
+    <details class="paper">
       <summary>A plant I want is greyed out in the shop.</summary>
       <div class="answer"><p>It needs a bigger home first; the card says which one. Rarer plants are also
       in stock only on some days, so check back tomorrow. Water lilies need a home with a pond.</p></div>
+    </details>
+    <details class="paper">
+      <summary>How many plants can my home hold?</summary>
+      <div class="answer"><p>The Studio Apartment holds 20, the City Flat 60, the Townhouse 120, the Garden
+      Cottage 160, and the last home 220. Plants on the potting bench are extra, up to 12.</p></div>
+    </details>
+    <details class="paper">
+      <summary>My plants moved after an update.</summary>
+      <div class="answer"><p>They shouldn't. Every plant goes back to its room and spot. If a room's furniture
+      changed and a spot no longer fits, the plant waits on the potting bench (the tab on the left edge) so you
+      can choose a new place for it. Nothing is ever lost.</p></div>
+    </details>
+  </div>
+
+  <h3 class="faq-group" id="q-goals">Goals, coins and homes</h3>
+  <div class="faq">
+    <details class="paper">
+      <summary>How do I earn coins?</summary>
+      <div class="answer"><p>Read the paper each day for its gift, earn achievements and medals, nurse rescue plants back to health, and sell spare plants, cuttings and harvests. <a href="play.html#earning">More ways to earn.</a></p></div>
+    </details>
+    <details class="paper">
+      <summary>What’s the difference between goals, medals and achievements?</summary>
+      <div class="answer"><p>Goals show what to do next. Medals reward things you do again and again. Achievements are milestones you reach once. <a href="play.html#goals">See some examples.</a></p></div>
+    </details>
+    <details class="paper">
+      <summary>How do I get Reputation?</summary>
+      <div class="answer"><p>Keep your plants thriving, and earn achievements and medals. It can’t be bought.</p></div>
+    </details>
+    <details class="paper">
+      <summary>What do I need for the next home?</summary>
+      <div class="answer"><p>Reputation, coins and one gardening goal. Goals › Next home shows how far along you are. <a href="play.html#homes">See what every home needs.</a></p></div>
+    </details>
+    <details class="paper">
+      <summary>Why can't I move to the Townhouse?</summary>
+      <div class="answer"><p>The first two homes are free. Moving on needs The Full Home, a one-time purchase.
+      Goals › Next home shows it, and the button changes to Unlock once you're otherwise ready.</p></div>
+    </details>
+    <details class="paper">
+      <summary>What happens to the plants I leave behind?</summary>
+      <div class="answer"><p>The new tenant looks after them, and they never wilt. You can visit from the menu (Your homes) and buy any of them back.</p></div>
+    </details>
+  </div>
+
+  <h3 class="faq-group" id="q-garden">Garden and seasons</h3>
+  <div class="faq">
+    <details class="paper">
+      <summary>Watering a big garden takes a long time.</summary>
+      <div class="answer"><p>From the Townhouse on, the garden shop sells sprinklers and rain barrels. Tap one
+      to water the thirsty plants near it. A sprinkler needs an hour to refill; a barrel fills when it
+      rains.</p></div>
+    </details>
+    <details class="paper">
+      <summary>The seasons are the wrong way round.</summary>
+      <div class="answer"><p>If you live south of the equator, turn on Settings › Look › Southern hemisphere
+      seasons.</p></div>
     </details>
     <details class="paper">
       <summary>Where did the Christmas tree go?</summary>
@@ -87,30 +166,52 @@
       <div class="answer"><p>Tap the tree. To switch them off, tap it again while it's selected. The lights
       work from December 1 to January 6.</p></div>
     </details>
+  </div>
+
+  <h3 class="faq-group" id="q-home">Furniture and settings</h3>
+  <div class="faq">
     <details class="paper">
-      <summary>The seasons are the wrong way round.</summary>
-      <div class="answer"><p>If you live south of the equator, turn on Settings › Look › Southern hemisphere
-      seasons.</p></div>
+      <summary>How do I move furniture or hang pictures?</summary>
+      <div class="answer"><p>Tap the room's name plate at the bottom, then "Arrange this room's furniture" (or
+      "Arrange the garden"). Drag a piece to move it, or tap it for Turn, Restyle, Recolour or Put away.
+      "Add to the wall" adds pictures, mirrors and clocks. Drag a picture over a door to hang it there. In the
+      furniture shop, "Try in the room" lets you see a piece in place before you pay for it.</p></div>
     </details>
     <details class="paper">
-      <summary>How many plants can my home hold?</summary>
-      <div class="answer"><p>The Studio Apartment holds 20, the City Flat 60, the Townhouse 120, the Garden
-      Cottage 160, and the last home 220. Plants on the potting bench are extra, up to 12.</p></div>
+      <summary>Can I turn off the music, sounds or vibration?</summary>
+      <div class="answer"><p>Yes, all three are in Settings.</p></div>
     </details>
     <details class="paper">
-      <summary>Watering a big garden takes a long time.</summary>
-      <div class="answer"><p>From the Townhouse on, the garden shop sells sprinklers and rain barrels. Tap one
-      to water the thirsty plants near it. A sprinkler needs an hour to refill; a barrel fills when it
-      rains.</p></div>
+      <summary>Do I have to tip and shake my phone?</summary>
+      <div class="answer"><p>No. Those tools also have a button to hold or something to tap.</p></div>
     </details>
     <details class="paper">
       <summary>The room moves when I tilt my phone.</summary>
       <div class="answer"><p>That's Tilt to peek. You can turn it off in Settings › Look.</p></div>
     </details>
     <details class="paper">
-      <summary>Why can't I move to the Townhouse?</summary>
-      <div class="answer"><p>The first two homes are free. Moving on needs The Full Home, a one-time purchase.
-      Goals › Next home shows it, and the button changes to Unlock once you're otherwise ready.</p></div>
+      <summary>Why doesn't the game turn sideways?</summary>
+      <div class="answer"><p>Verdancy Home is made to be played with the phone upright.</p></div>
+    </details>
+    <details class="paper">
+      <summary>Can I see the tour again, or start over?</summary>
+      <div class="answer"><p>Both are in Settings. Starting over erases your garden, so be sure first.</p></div>
+    </details>
+  </div>
+
+  <h3 class="faq-group" id="q-buying">Purchases and your iPhone</h3>
+  <div class="faq">
+    <details class="paper">
+      <summary>Is the game free?</summary>
+      <div class="answer"><p>The first two homes are free, for as long as you like. The Full Home, bought once, opens the rest. There are no ads and no subscription.</p></div>
+    </details>
+    <details class="paper">
+      <summary>What are Dewdrops?</summary>
+      <div class="answer"><p>An optional extra you can buy and trade for coins. They save a little waiting, but you never need them, and they can’t buy Reputation.</p></div>
+    </details>
+    <details class="paper">
+      <summary>Are Dewdrops the same as The Full Home?</summary>
+      <div class="answer"><p>No. The Full Home is bought once and lets you move on past the City Flat. Dewdrops are only for coins.</p></div>
     </details>
     <details class="paper">
       <summary>I bought Dewdrops or The Full Home and it didn't arrive.</summary>
@@ -135,23 +236,6 @@
       Deleting the app deletes the game.</p></div>
     </details>
     <details class="paper">
-      <summary>How do I move furniture or hang pictures?</summary>
-      <div class="answer"><p>Tap the room's name plate at the bottom, then "Arrange this room's furniture" (or
-      "Arrange the garden"). Drag a piece to move it, or tap it for Turn, Restyle, Recolour or Put away.
-      "Add to the wall" adds pictures, mirrors and clocks. Drag a picture over a door to hang it there. In the
-      furniture shop, "Try in the room" lets you see a piece in place before you pay for it.</p></div>
-    </details>
-    <details class="paper">
-      <summary>Why doesn't the game turn sideways?</summary>
-      <div class="answer"><p>Verdancy Home is made to be played with the phone upright.</p></div>
-    </details>
-    <details class="paper">
-      <summary>My plants moved after an update.</summary>
-      <div class="answer"><p>They shouldn't. Every plant goes back to its room and spot. If a room's furniture
-      changed and a spot no longer fits, the plant waits on the potting bench (the tab on the left edge) so you
-      can choose a new place for it. Nothing is ever lost.</p></div>
-    </details>
-    <details class="paper">
       <summary>My beta stopped working.</summary>
       <div class="answer"><p>TestFlight builds expire 90 days after they are uploaded. Install the newest build
       from TestFlight and your garden carries on where it was.</p></div>
@@ -171,6 +255,7 @@
   <div class="wrap">
     <nav aria-label="Footer">
       <a href="index.html">Home</a>
+      <a href="play.html">How to play</a>
       <a href="privacy.html">Privacy</a>
       <a href="mailto:support@verdancyhome.com">support@verdancyhome.com</a>
     </nav>
