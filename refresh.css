@@ -214,3 +214,12 @@ button.gbtn { border: 0; padding: 0; background: none; cursor: pointer; touch-ac
 @media (min-width: 761px) { .scene .wrap, .scene.flip .wrap { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 .scene .visitors { display: flex; gap: 20px; min-width: 0; }
 .scene .visitors img { flex: 0 1 84px; min-width: 0; width: 100%; height: auto; }
+/* one card on its own (Support without the beta card) fills the row; the App Store badge lines up with the words */
+.help > .paper:only-child { grid-column: 1 / -1; }
+.last .store-badge { margin-left: -14px; justify-self: start; }
+@media (min-width: 761px) { .hero2 .store-badge { margin-left: -14px; } }
+/* six visitors: one row where it fits, two rows of three on narrow screens */
+.scene .visitors { display: grid; grid-template-columns: repeat(6, minmax(0, 84px)); gap: 16px; align-items: center; }
+.scene .visitors img { aspect-ratio: 1; object-fit: contain; height: auto; }
+@media (max-width: 1000px) { .scene .visitors { grid-template-columns: repeat(3, minmax(0, 92px)); gap: 16px 24px; } }
+@media (max-width: 760px) { .scene .visitors { justify-content: center; } }
