@@ -223,3 +223,28 @@ button.gbtn { border: 0; padding: 0; background: none; cursor: pointer; touch-ac
 .scene .visitors img { aspect-ratio: 1; object-fit: contain; height: auto; }
 @media (max-width: 1000px) { .scene .visitors { grid-template-columns: repeat(3, minmax(0, 92px)); gap: 16px 24px; } }
 @media (max-width: 760px) { .scene .visitors { justify-content: center; } }
+
+/* iPhone Duo, open (1.1) */
+.scene.duo { padding-block: 24px 80px; }
+.scene.duo .wrap { display: block; text-align: center; }
+.scene.duo p { max-width: 34em; margin: 12px auto 0; text-wrap: balance; }
+@media (max-width: 760px) { .scene.duo { padding-block: 8px 56px; } }
+/* the closed and open Duo in Apple's own frames, at their true relative size, the iPad too (1.69 times the open Duo's width). Apple's rule: nothing added to the frame, no shadow */
+.scene.duo > .wrap > .duo-pair { display: flex; justify-content: center; gap: 4.3%; margin: 40px auto 0; width: 93.3%; max-width: 840px; }
+.duo-pair figure, .ipad { margin: 0; min-width: 0; }
+.duo-pair .front { flex: 1574 1 0; }
+.duo-pair .inside { flex: 3093 1 0; }
+.duo-frame { position: relative; display: block; }
+.duo-bezel { display: block; position: relative; width: 100%; height: auto; }
+.duo-screen { position: absolute; display: block; }
+.front .duo-screen { left: 5.591%; top: 3.646%; width: 88.818%; height: 92.707%; border-radius: .7% 8.3% 8.3% .7% / .5% 5.7% 5.7% .5%; }
+.inside .duo-screen { left: 3.88%; top: 5.34%; width: 92.24%; height: 89.319%; border-radius: 3.9% / 5.5%; }
+.ipad .duo-screen { left: 4.133%; top: 5.13%; width: 91.733%; height: 89.739%; border-radius: 1.1% / 1.5%; }
+.ipad { margin: 52px auto 0; max-width: 900px; }
+.scene.duo figcaption { margin-top: 16px; font: 800 15px Nunito, sans-serif; color: #FAF2DB; }
+@media (max-width: 760px) {
+  .scene.duo > .wrap > .duo-pair { flex-direction: column; align-items: center; gap: 28px; margin-top: 26px; width: 100%; }
+  .duo-pair .front { flex: none; width: 58%; }
+  .duo-pair .inside { flex: none; width: 100%; }
+  .ipad { margin-top: 28px; }
+}
