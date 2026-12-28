@@ -248,3 +248,56 @@ button.gbtn { border: 0; padding: 0; background: none; cursor: pointer; touch-ac
   .duo-pair .inside { flex: none; width: 100%; }
   .ipad { margin-top: 28px; }
 }
+
+/* ---------- the coloring book (coloring-book.html, 2026-12-19) ---------- */
+.cbook { display: grid; gap: 18px; justify-items: center; padding-bottom: 24px; }
+/* The whole spread fits on the screen: two pages are 1.545 times as wide as tall. */
+.book-stage { width: min(100%, 900px, calc((100svh - 150px) * 1.545)); margin: 0 auto; }
+.book { outline-offset: 6px; }
+.book:focus-visible { outline: 3px solid var(--gold); border-radius: 4px; }
+.bpage { background: #fff; overflow: hidden; }
+.bpage img { width: 100%; height: 100%; object-fit: cover; }
+/* Without the script: every page in a grid. */
+.book:not(.stf__parent):not(.still) { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 14px; }
+.book:not(.stf__parent):not(.still) .bpage { box-shadow: var(--shadow); }
+/* Reduce Motion: the page or spread just changes. */
+.book.still { display: flex; justify-content: center; }
+.book.still .bpage { flex: 0 0 auto; width: min(100%, 425px); box-shadow: var(--shadow); }
+.book.still.wide .bpage { width: 50%; }
+.book.still.wide.front { justify-content: flex-end; }
+.book.still.wide.back { justify-content: flex-start; }
+.book.stf__parent .bpage { box-shadow: none; }
+.book-turn { display: flex; align-items: center; justify-content: center; gap: 18px; flex-wrap: wrap; }
+.book-turn .gbtn { border: 0; padding: 0; background: none; cursor: pointer; }
+.book-turn .gbtn > span { padding: 11px 18px; font-size: 16px; }
+.book-turn .gbtn:disabled { opacity: .45; cursor: default; }
+.book-turn .gbtn:disabled > span { transform: translateY(-3px); }
+.book-count { font: 800 16px/1.2 var(--f-game); color: var(--on-night); min-width: 10ch; text-align: center; font-variant-numeric: tabular-nums; }
+.book-hint { color: var(--on-night-soft); font-size: 15px; text-align: center; }
+.book-get { display: grid; gap: 14px; justify-items: center; text-align: center; max-width: 520px; width: 100%; }
+.gbtn.waiting { cursor: default; }
+.paper a.gbtn.cream { color: var(--ink); }   /* cream buttons on paper keep ink words (the paper rule makes button words white) */
+@media (max-width: 520px) { .book-turn { gap: 10px; } .book-turn .gbtn > span { padding: 10px 14px; font-size: 15px; } }
+
+/* home: the coloring book, its cover in front of two of its pages (2026-12-25) */
+.cb .wrap { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); gap: 56px; align-items: center; }
+.cb-pile { position: relative; display: block; width: min(100%, 520px); aspect-ratio: 1.16; justify-self: center; }
+.cb-pile img { position: absolute; top: 50%; left: 50%; width: 54%; height: auto; background: #fff; border-radius: 3px; box-shadow: 0 1px 2px rgba(60, 30, 10, .3), 0 10px 24px rgba(60, 30, 10, .28); }
+.cb-pile .left { transform: translate(-88%, -48%) rotate(-9deg); }
+.cb-pile .right { transform: translate(-12%, -48%) rotate(9deg); }
+.cb-pile .cover { width: 60%; transform: translate(-50%, -50%); }
+.cb-words { display: grid; gap: 16px; justify-items: start; }
+.home .cb-words h2 { color: var(--ink); font-size: clamp(30px, 3.6vw, 42px); }
+@media (max-width: 760px) {
+  .cb .wrap { grid-template-columns: minmax(0, 1fr); gap: 32px; }
+  .cb-pile { width: min(100%, 400px); }
+}
+#amazon > span { background: linear-gradient(#3C7D56, #2F6B49); }
+/* the fold between two open pages */
+@media (min-width: 760px) {
+  .bpage { position: relative; }
+  .bpage::after { content: ""; position: absolute; inset: 0; pointer-events: none; }
+  .bpage:nth-child(even)::after { background: linear-gradient(270deg, rgba(40, 28, 16, .3), rgba(40, 28, 16, .07) 4%, transparent 11%); }
+  .bpage:nth-child(odd):not(:first-child)::after { background: linear-gradient(90deg, rgba(40, 28, 16, .3), rgba(40, 28, 16, .07) 4%, transparent 11%); }
+  .bpage:last-child::after { background: none !important; }
+}
